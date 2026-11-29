@@ -1,0 +1,8 @@
+name: nvidia-a100
+matrix_tflops: 312.0
+vector_tflops: 19.5
+mem_bandwidth_gbps: 2039.0
+hbm_capacity_gb: 80.0
+n_devices: 1
+interconnect_gbps: 600.0
+bytes_per_param: 2

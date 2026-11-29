@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wideforge"
+version = "1.0.0"
+description = "千亿级 MoE 大模型架构协同设计与长上下文推理引擎（零依赖）"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "wideforge contributors" }]
+keywords = ["moe", "mla", "dsa", "sparse-attention", "llm", "inference", "ascend"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+wideforge = "wideforge.cli:main"
+
+[tool.setuptools]
+packages = ["wideforge"]

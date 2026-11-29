@@ -1,0 +1,13 @@
+name: Docker
+
+on:
+  push:
+    tags: [ "v*" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 构建镜像
+        run: docker build -f deploy/Dockerfile -t wideforge:${{ github.ref_name }} .

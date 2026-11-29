@@ -1,0 +1,7 @@
+# 玩具级 MoE（机制演示）
+moe:
+  hidden_size: 64
+  n_experts: 16
+  top_k: 4
+  expert_hidden: 64
+  shared_expert: true

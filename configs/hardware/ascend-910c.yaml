@@ -1,0 +1,8 @@
+name: ascend-910c
+matrix_tflops: 376.0
+vector_tflops: 40.0
+mem_bandwidth_gbps: 3200.0
+hbm_capacity_gb: 64.0
+n_devices: 8192
+interconnect_gbps: 200.0
+bytes_per_param: 2

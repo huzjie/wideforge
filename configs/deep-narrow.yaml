@@ -1,0 +1,14 @@
+# 对照组：60 层窄专家（wide-and-shallow 对比用）
+arch:
+  name: deep-narrow
+  n_layers: 60
+  hidden_size: 4096
+  n_heads: 32
+  head_dim: 128
+  kv_latent_dim: 512
+  n_experts: 256
+  top_k: 12
+  expert_hidden: 2333
+  shared_expert: true
+  vocab_size: 152064
+  max_seq_len: 1000000

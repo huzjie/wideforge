@@ -1,0 +1,19 @@
+# Xing4.1-Preview 示意架构（量级一致，非字节级复刻）
+arch:
+  name: xing4.1-preview
+  n_layers: 45
+  hidden_size: 4096
+  n_heads: 32
+  head_dim: 128
+  kv_latent_dim: 512
+  n_experts: 256
+  top_k: 12
+  expert_hidden: 3072
+  shared_expert: true
+  vocab_size: 152064
+  max_seq_len: 1000000
+  dsa_first_tokens: 64
+  dsa_window_size: 1024
+  dsa_top_r: 2048
+  dsa_compression: 64
+  indexshare_refresh: 4

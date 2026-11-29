@@ -1,0 +1,8 @@
+name: nvidia-h100
+matrix_tflops: 989.0
+vector_tflops: 160.0
+mem_bandwidth_gbps: 3350.0
+hbm_capacity_gb: 80.0
+n_devices: 8192
+interconnect_gbps: 450.0
+bytes_per_param: 2

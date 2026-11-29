@@ -1,0 +1,7 @@
+# 集群并行切分（8192 卡）
+cluster:
+  n_devices: 8192
+  dp: 2048
+  tp: 1
+  pp: 4
+  ep: 1

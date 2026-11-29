@@ -1,0 +1,6 @@
+# DSA 稀疏注意力
+dsa:
+  first_tokens: 64
+  window_size: 1024
+  top_r: 2048
+  compression: 64

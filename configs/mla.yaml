@@ -1,0 +1,7 @@
+# 玩具级 MLA（机制演示）
+mla:
+  hidden_size: 64
+  n_heads: 8
+  head_dim: 8
+  kv_latent_dim: 16
+  rope_head_dim: 8

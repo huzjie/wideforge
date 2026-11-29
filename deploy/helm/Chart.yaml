@@ -1,0 +1,6 @@
+apiVersion: v2
+name: wideforge
+description: 千亿级 MoE 大模型架构协同设计与长上下文推理引擎
+type: application
+version: 1.0.0
+appVersion: "1.0.0"

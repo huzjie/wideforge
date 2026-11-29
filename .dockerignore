@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+tests/
+docs/
+examples/
+configs/
+prompts/
+recipes/
+.git/
+.venv/
